@@ -1,6 +1,6 @@
 # ROADVIEW
 
-CAD 도면 좌표와 카카오 로드뷰를 연동하는 AutoLISP (CADian / IntelliCAD 계열).
+CAD 도면 좌표와 카카오 로드뷰를 실시간으로 연동하는 AutoLISP (CADian / IntelliCAD 계열).
 
 - `ROADVIEW` : 도면에서 점을 클릭하면 해당 위치의 로드뷰를 브라우저로 엽니다.
 - 로드뷰에서 위치를 옮기면 CAD 화면이 따라 이동합니다. (브라우저의 📡 버튼으로 켜기/끄기)
