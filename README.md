@@ -15,7 +15,5 @@ CAD 도면 좌표와 카카오 로드뷰를 연동하는 AutoLISP (CADian / Inte
 ## 요구 사항 / 제한
 
 - Windows, PowerShell, CAD의 COM 자동화(`Icad.Application`). 설치된 CADian의 ProgID는 APPLOAD 시 자동 탐지됩니다.
-- 로컬 서버(`localhost:8600`)를 임시 폴더에 생성해 사용합니다.
 - 좌표계는 TM중부원점(EPSG:5186 근사)으로 고정되어 있습니다. 다른 좌표계는 `TM2WGS84`, `WGS2TM`, 서버 내부 `ConvertTo-TM`을 함께 수정해야 합니다.
 - CAD 화면 이동 시 로드뷰가 따라가는 방향(CAD → 로드뷰)은 지원하지 않습니다.
-- AutoCAD는 검증하지 않았습니다.
